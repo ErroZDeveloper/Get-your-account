@@ -1,8 +1,3 @@
-import webbrowser
-import tempfile
-import os
-
-html_code = """
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -120,13 +115,3 @@ async function send() {
 
 </body>
 </html>
-
-"""
-
-# cria arquivo temporário
-with tempfile.NamedTemporaryFile(delete=False, suffix=".html", mode="w", encoding="utf-8") as f:
-    f.write(html_code)
-    caminho = f.name
-
-# abre no navegador
-webbrowser.open("file://" + os.path.abspath(caminho))
